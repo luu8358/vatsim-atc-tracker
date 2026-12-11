@@ -1,1 +1,61 @@
-
+{
+  "last_updated": "2026-12-11T04:30:18.342519+00:00",
+  "online_now": [
+    {
+      "cid": "1733695",
+      "name": "Hoang An",
+      "callsign": "VVHM_CTR",
+      "frequency": "132.350",
+      "facility": "CTR",
+      "logon_time": "2026-12-11T03:51:49.1149317Z",
+      "duration_hours": 0.64
+    },
+    {
+      "cid": "1708358",
+      "name": "1708358",
+      "callsign": "VVTS_TWR",
+      "frequency": "118.700",
+      "facility": "TWR",
+      "logon_time": "2026-12-11T03:57:17.5595309Z",
+      "duration_hours": 0.55
+    }
+  ],
+  "controllers": {
+    "1733695": {
+      "name": "Hoang An",
+      "total_hours": 0.6415,
+      "sessions_count": 1,
+      "by_facility": {
+        "CTR": 0.6415
+      },
+      "last_seen": "2026-12-11T04:30:18.342519+00:00"
+    },
+    "1708358": {
+      "name": "1708358",
+      "total_hours": 0.5502,
+      "sessions_count": 1,
+      "by_facility": {
+        "TWR": 0.5502
+      },
+      "last_seen": "2026-12-11T04:30:18.342519+00:00"
+    }
+  },
+  "sessions": {
+    "1733695_2026-12-11T03:51:49.1149317Z": {
+      "cid": "1733695",
+      "callsign": "VVHM_CTR",
+      "facility": "CTR",
+      "logon_time": "2026-12-11T03:51:49.1149317Z",
+      "last_seen": "2026-12-11T04:30:18.342519+00:00",
+      "logged_hours": 0.6415
+    },
+    "1708358_2026-12-11T03:57:17.5595309Z": {
+      "cid": "1708358",
+      "callsign": "VVTS_TWR",
+      "facility": "TWR",
+      "logon_time": "2026-12-11T03:57:17.5595309Z",
+      "last_seen": "2026-12-11T04:30:18.342519+00:00",
+      "logged_hours": 0.5502
+    }
+  }
+}
