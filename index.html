@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VATSIM Division ATC Hours Tracker</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --green: #22c55e;
+      --border: #334155;
+    }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    h1, h2 { margin-bottom: 0.5rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 2rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; }
+    th, td {
+      text-align: left;
+      padding: 0.65rem 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    th { color: var(--muted); font-weight: 600; font-size: 0.85rem; }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.45rem;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+    }
+    .live-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: var(--green);
+      border-radius: 50%;
+      margin-right: 6px;
+    }
+  </style>
+</head>
+<body>
+  <h1>VATSIM Division ATC Tracker</h1>
+  <div class="meta" id="last-updated">Loading feed data...</div>
+
+  <div class="card">
+    <h2><span class="live-dot"></span>Currently Online ATC</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Callsign</th>
+          <th>Facility</th>
+          <th>Frequency</th>
+          <th>Controller</th>
+          <th>Session Time</th>
+        </tr>
+      </thead>
+      <tbody id="online-body">
+        <tr><td colspan="5">Loading...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Division ATC Leaderboard</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>Controller</th>
+          <th>CID</th>
+          <th>Sessions</th>
+          <th>Breakdown</th>
+          <th>Total Hours</th>
+        </tr>
+      </thead>
+      <tbody id="leaderboard-body">
+        <tr><td colspan="6">Loading...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    async function loadStats() {
+      try {
+        const res = await fetch('./data/stats.json?t=' + Date.now());
+        const data = await res.json();
+
+        document.getElementById('last-updated').textContent =
+          `Last polled (UTC): ${data.last_updated || 'Never'}`;
+
+        // Render Online Now
+        const onlineBody = document.getElementById('online-body');
+        if (!data.online_now || data.online_now.length === 0) {
+          onlineBody.innerHTML = '<tr><td colspan="5" style="color:#94a3b8;">No division ATC online right now.</td></tr>';
+        } else {
+          onlineBody.innerHTML = data.online_now.map(c => `
+            <tr>
+              <td><strong>${c.callsign}</strong></td>
+              <td><span class="badge">${c.facility}</span></td>
+              <td>${c.frequency}</td>
+              <td>${c.name} (${c.cid})</td>
+              <td>${c.duration_hours.toFixed(2)} hrs</td>
+            </tr>
+          `).join('');
+        }
+
+        // Render Leaderboard
+        const controllers = Object.entries(data.controllers || {})
+          .map(([cid, info]) => ({ cid, ...info }))
+          .sort((a, b) => b.total_hours - a.total_hours);
+
+        const lbBody = document.getElementById('leaderboard-body');
+        if (controllers.length === 0) {
+          lbBody.innerHTML = '<tr><td colspan="6" style="color:#94a3b8;">No hours recorded yet.</td></tr>';
+        } else {
+          lbBody.innerHTML = controllers.map((c, idx) => {
+            const breakdown = Object.entries(c.by_facility || {})
+              .map(([fac, hrs]) => `${fac}: ${hrs.toFixed(1)}h`)
+              .join(' · ');
+            return `
+              <tr>
+                <td>#${idx + 1}</td>
+                <td><strong>${c.name}</strong></td>
+                <td>${c.cid}</td>
+                <td>${c.sessions_count}</td>
+                <td style="color:#94a3b8;font-size:0.85rem;">${breakdown}</td>
+                <td><strong>${c.total_hours.toFixed(2)} hrs</strong></td>
+              </tr>
+            `;
+          }).join('');
+        }
+      } catch (err) {
+        document.getElementById('last-updated').textContent =
+          'Waiting for first GitHub Actions run to generate data/stats.json...';
+      }
+    }
+    loadStats();
+  </script>
+</body>
+</html>
