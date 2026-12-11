@@ -1,0 +1,35 @@
+name: VATSIM Division ATC Tracker
+
+on:
+  schedule:
+    # Runs every 5 minutes
+    - cron: '*/5 * * * *'
+  workflow_dispatch: # Allows manual testing from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  track-atc:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run VATSIM tracker script
+        run: python tracker.py
+
+      - name: Commit and push updated stats
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/stats.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update VATSIM ATC hours [skip ci]"
+            git push
+          fi
