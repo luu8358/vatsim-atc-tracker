@@ -25,15 +25,22 @@ FACILITY_MAP = {
 
 
 def load_data():
-    if os.path.exists(DATA_FILE):
-        with open(DATA_FILE, "r", encoding="utf-8") as f:
-            return json.load(f)
-    return {
+    default_db = {
         "last_updated": None,
         "online_now": [],
         "controllers": {},
         "sessions": {},
     }
+    if not os.path.exists(DATA_FILE):
+        return default_db
+    try:
+        with open(DATA_FILE, "r", encoding="utf-8") as f:
+            content = f.read().strip()
+            if not content:
+                return default_db
+            return json.loads(content)
+    except (json.JSONDecodeError, OSError):
+        return default_db
 
 
 def save_data(data):
