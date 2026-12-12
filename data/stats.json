@@ -1,15 +1,52 @@
 {
-  "last_updated": "2026-12-11T21:17:09.700358+00:00",
-  "online_now": [],
+  "last_updated": "2026-12-12T11:16:32.315084+00:00",
+  "online_now": [
+    {
+      "cid": "1718046",
+      "name": "Ly Thuc Duy",
+      "callsign": "VVTS_DEL",
+      "frequency": "121.800",
+      "facility": "DEL",
+      "logon_time": "2026-12-12T07:59:40.2027294Z",
+      "duration_hours": 3.28
+    },
+    {
+      "cid": "1833147",
+      "name": "Tu Gia Long",
+      "callsign": "VVTS_GND",
+      "frequency": "121.900",
+      "facility": "GND",
+      "logon_time": "2026-12-12T09:46:57.4383524Z",
+      "duration_hours": 1.49
+    },
+    {
+      "cid": "1733695",
+      "name": "Hoang An",
+      "callsign": "VVHM_4_CTR",
+      "frequency": "133.050",
+      "facility": "CTR",
+      "logon_time": "2026-12-12T10:33:01.2834638Z",
+      "duration_hours": 0.73
+    },
+    {
+      "cid": "1502513",
+      "name": "Duc Nguyen",
+      "callsign": "VVHM_5_CTR",
+      "frequency": "120.700",
+      "facility": "CTR",
+      "logon_time": "2026-12-12T10:33:43.2852177Z",
+      "duration_hours": 0.71
+    }
+  ],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
-      "total_hours": 0.6415,
-      "sessions_count": 1,
+      "total_hours": 1.3668,
+      "sessions_count": 2,
       "by_facility": {
-        "CTR": 0.6415
+        "CTR": 1.3668
       },
-      "last_seen": "2026-12-11T04:30:18.342519+00:00"
+      "last_seen": "2026-12-12T11:16:32.315084+00:00"
     },
     "1708358": {
       "name": "1708358",
@@ -19,6 +56,33 @@
         "TWR": 0.5502
       },
       "last_seen": "2026-12-11T04:30:18.342519+00:00"
+    },
+    "1718046": {
+      "name": "Ly Thuc Duy",
+      "total_hours": 3.2811,
+      "sessions_count": 1,
+      "by_facility": {
+        "DEL": 3.2811
+      },
+      "last_seen": "2026-12-12T11:16:32.315084+00:00"
+    },
+    "1833147": {
+      "name": "Tu Gia Long",
+      "total_hours": 1.493,
+      "sessions_count": 1,
+      "by_facility": {
+        "GND": 1.493
+      },
+      "last_seen": "2026-12-12T11:16:32.315084+00:00"
+    },
+    "1502513": {
+      "name": "Duc Nguyen",
+      "total_hours": 0.7136,
+      "sessions_count": 1,
+      "by_facility": {
+        "CTR": 0.7136
+      },
+      "last_seen": "2026-12-12T11:16:32.315084+00:00"
     }
   },
   "sessions": {
@@ -37,6 +101,38 @@
       "logon_time": "2026-12-11T03:57:17.5595309Z",
       "last_seen": "2026-12-11T04:30:18.342519+00:00",
       "logged_hours": 0.5502
+    },
+    "1718046_2026-12-12T07:59:40.2027294Z": {
+      "cid": "1718046",
+      "callsign": "VVTS_DEL",
+      "facility": "DEL",
+      "logon_time": "2026-12-12T07:59:40.2027294Z",
+      "last_seen": "2026-12-12T11:16:32.315084+00:00",
+      "logged_hours": 3.2811
+    },
+    "1833147_2026-12-12T09:46:57.4383524Z": {
+      "cid": "1833147",
+      "callsign": "VVTS_GND",
+      "facility": "GND",
+      "logon_time": "2026-12-12T09:46:57.4383524Z",
+      "last_seen": "2026-12-12T11:16:32.315084+00:00",
+      "logged_hours": 1.493
+    },
+    "1733695_2026-12-12T10:33:01.2834638Z": {
+      "cid": "1733695",
+      "callsign": "VVHM_4_CTR",
+      "facility": "CTR",
+      "logon_time": "2026-12-12T10:33:01.2834638Z",
+      "last_seen": "2026-12-12T11:16:32.315084+00:00",
+      "logged_hours": 0.7253
+    },
+    "1502513_2026-12-12T10:33:43.2852177Z": {
+      "cid": "1502513",
+      "callsign": "VVHM_5_CTR",
+      "facility": "CTR",
+      "logon_time": "2026-12-12T10:33:43.2852177Z",
+      "last_seen": "2026-12-12T11:16:32.315084+00:00",
+      "logged_hours": 0.7136
     }
   }
 }
