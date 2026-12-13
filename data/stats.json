@@ -1,43 +1,6 @@
 {
-  "last_updated": "2026-12-12T11:16:32.315084+00:00",
-  "online_now": [
-    {
-      "cid": "1718046",
-      "name": "Ly Thuc Duy",
-      "callsign": "VVTS_DEL",
-      "frequency": "121.800",
-      "facility": "DEL",
-      "logon_time": "2026-12-12T07:59:40.2027294Z",
-      "duration_hours": 3.28
-    },
-    {
-      "cid": "1833147",
-      "name": "Tu Gia Long",
-      "callsign": "VVTS_GND",
-      "frequency": "121.900",
-      "facility": "GND",
-      "logon_time": "2026-12-12T09:46:57.4383524Z",
-      "duration_hours": 1.49
-    },
-    {
-      "cid": "1733695",
-      "name": "Hoang An",
-      "callsign": "VVHM_4_CTR",
-      "frequency": "133.050",
-      "facility": "CTR",
-      "logon_time": "2026-12-12T10:33:01.2834638Z",
-      "duration_hours": 0.73
-    },
-    {
-      "cid": "1502513",
-      "name": "Duc Nguyen",
-      "callsign": "VVHM_5_CTR",
-      "frequency": "120.700",
-      "facility": "CTR",
-      "logon_time": "2026-12-12T10:33:43.2852177Z",
-      "duration_hours": 0.71
-    }
-  ],
+  "last_updated": "2026-12-13T03:02:55.997732+00:00",
+  "online_now": [],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
