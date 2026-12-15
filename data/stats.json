@@ -1,6 +1,16 @@
 {
-  "last_updated": "2026-12-14T07:10:36.007349+00:00",
-  "online_now": [],
+  "last_updated": "2026-12-15T03:43:53.134831+00:00",
+  "online_now": [
+    {
+      "cid": "1708358",
+      "name": "1708358",
+      "callsign": "VVTS_TWR",
+      "frequency": "118.700",
+      "facility": "TWR",
+      "logon_time": "2026-12-15T03:17:30.891816Z",
+      "duration_hours": 0.44
+    }
+  ],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
@@ -13,12 +23,12 @@
     },
     "1708358": {
       "name": "1708358",
-      "total_hours": 0.5502,
-      "sessions_count": 1,
+      "total_hours": 0.9897,
+      "sessions_count": 2,
       "by_facility": {
-        "TWR": 0.5502
+        "TWR": 0.9897
       },
-      "last_seen": "2026-12-11T04:30:18.342519+00:00"
+      "last_seen": "2026-12-15T03:43:53.134831+00:00"
     },
     "1718046": {
       "name": "Ly Thuc Duy",
@@ -96,6 +106,14 @@
       "logon_time": "2026-12-12T10:33:43.2852177Z",
       "last_seen": "2026-12-12T11:16:32.315084+00:00",
       "logged_hours": 0.7136
+    },
+    "1708358_2026-12-15T03:17:30.891816Z": {
+      "cid": "1708358",
+      "callsign": "VVTS_TWR",
+      "facility": "TWR",
+      "logon_time": "2026-12-15T03:17:30.891816Z",
+      "last_seen": "2026-12-15T03:43:53.134831+00:00",
+      "logged_hours": 0.4395
     }
   }
 }
