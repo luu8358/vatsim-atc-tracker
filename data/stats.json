@@ -1,16 +1,6 @@
 {
-  "last_updated": "2026-12-15T03:43:53.134831+00:00",
-  "online_now": [
-    {
-      "cid": "1708358",
-      "name": "1708358",
-      "callsign": "VVTS_TWR",
-      "frequency": "118.700",
-      "facility": "TWR",
-      "logon_time": "2026-12-15T03:17:30.891816Z",
-      "duration_hours": 0.44
-    }
-  ],
+  "last_updated": "2026-12-15T23:54:15.628008+00:00",
+  "online_now": [],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
