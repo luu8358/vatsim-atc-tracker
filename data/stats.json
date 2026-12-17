@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-17T14:40:21.396676+00:00",
+  "last_updated": "2026-12-17T19:23:39.837183+00:00",
   "online_now": [
     {
-      "cid": "1792412",
-      "name": "vongchhayyuth",
-      "callsign": "VVTS_GND",
-      "frequency": "121.900",
-      "facility": "GND",
-      "logon_time": "2026-12-17T13:37:34.4544613Z",
-      "duration_hours": 1.05
+      "cid": "1647005",
+      "name": "DH",
+      "callsign": "VVTS_APP",
+      "frequency": "125.500",
+      "facility": "APP",
+      "logon_time": "2026-12-17T15:03:06.3784821Z",
+      "duration_hours": 4.34
     }
   ],
   "controllers": {
@@ -65,6 +65,15 @@
         "GND": 1.0464
       },
       "last_seen": "2026-12-17T14:40:21.396676+00:00"
+    },
+    "1647005": {
+      "name": "DH",
+      "total_hours": 4.3426,
+      "sessions_count": 1,
+      "by_facility": {
+        "APP": 4.3426
+      },
+      "last_seen": "2026-12-17T19:23:39.837183+00:00"
     }
   },
   "sessions": {
@@ -131,6 +140,14 @@
       "logon_time": "2026-12-17T13:37:34.4544613Z",
       "last_seen": "2026-12-17T14:40:21.396676+00:00",
       "logged_hours": 1.0464
+    },
+    "1647005_2026-12-17T15:03:06.3784821Z": {
+      "cid": "1647005",
+      "callsign": "VVTS_APP",
+      "facility": "APP",
+      "logon_time": "2026-12-17T15:03:06.3784821Z",
+      "last_seen": "2026-12-17T19:23:39.837183+00:00",
+      "logged_hours": 4.3426
     }
   }
 }
