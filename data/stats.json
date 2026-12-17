@@ -1,16 +1,6 @@
 {
-  "last_updated": "2026-12-17T19:23:39.837183+00:00",
-  "online_now": [
-    {
-      "cid": "1647005",
-      "name": "DH",
-      "callsign": "VVTS_APP",
-      "frequency": "125.500",
-      "facility": "APP",
-      "logon_time": "2026-12-17T15:03:06.3784821Z",
-      "duration_hours": 4.34
-    }
-  ],
+  "last_updated": "2026-12-17T22:58:08.147637+00:00",
+  "online_now": [],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
