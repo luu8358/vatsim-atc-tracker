@@ -1,6 +1,16 @@
 {
-  "last_updated": "2026-12-17T07:44:33.610267+00:00",
-  "online_now": [],
+  "last_updated": "2026-12-17T14:40:21.396676+00:00",
+  "online_now": [
+    {
+      "cid": "1792412",
+      "name": "vongchhayyuth",
+      "callsign": "VVTS_GND",
+      "frequency": "121.900",
+      "facility": "GND",
+      "logon_time": "2026-12-17T13:37:34.4544613Z",
+      "duration_hours": 1.05
+    }
+  ],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
@@ -46,6 +56,15 @@
         "CTR": 0.7136
       },
       "last_seen": "2026-12-12T11:16:32.315084+00:00"
+    },
+    "1792412": {
+      "name": "vongchhayyuth",
+      "total_hours": 1.0464,
+      "sessions_count": 1,
+      "by_facility": {
+        "GND": 1.0464
+      },
+      "last_seen": "2026-12-17T14:40:21.396676+00:00"
     }
   },
   "sessions": {
@@ -104,6 +123,14 @@
       "logon_time": "2026-12-15T03:17:30.891816Z",
       "last_seen": "2026-12-15T03:43:53.134831+00:00",
       "logged_hours": 0.4395
+    },
+    "1792412_2026-12-17T13:37:34.4544613Z": {
+      "cid": "1792412",
+      "callsign": "VVTS_GND",
+      "facility": "GND",
+      "logon_time": "2026-12-17T13:37:34.4544613Z",
+      "last_seen": "2026-12-17T14:40:21.396676+00:00",
+      "logged_hours": 1.0464
     }
   }
 }
