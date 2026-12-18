@@ -1,6 +1,25 @@
 {
-  "last_updated": "2026-12-18T08:11:26.692586+00:00",
-  "online_now": [],
+  "last_updated": "2026-12-18T15:04:57.930469+00:00",
+  "online_now": [
+    {
+      "cid": "1502513",
+      "name": "Duc ",
+      "callsign": "VVTS_APP",
+      "frequency": "125.500",
+      "facility": "APP",
+      "logon_time": "2026-12-18T14:40:43.5637127Z",
+      "duration_hours": 0.4
+    },
+    {
+      "cid": "1822115",
+      "name": "Le Tung Binh",
+      "callsign": "VVTS_GND",
+      "frequency": "121.900",
+      "facility": "GND",
+      "logon_time": "2026-12-18T14:45:21.8995464Z",
+      "duration_hours": 0.33
+    }
+  ],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
@@ -39,13 +58,14 @@
       "last_seen": "2026-12-12T11:16:32.315084+00:00"
     },
     "1502513": {
-      "name": "Duc Nguyen",
-      "total_hours": 0.7136,
-      "sessions_count": 1,
+      "name": "Duc ",
+      "total_hours": 1.1176,
+      "sessions_count": 2,
       "by_facility": {
-        "CTR": 0.7136
+        "CTR": 0.7136,
+        "APP": 0.404
       },
-      "last_seen": "2026-12-12T11:16:32.315084+00:00"
+      "last_seen": "2026-12-18T15:04:57.930469+00:00"
     },
     "1792412": {
       "name": "vongchhayyuth",
@@ -64,6 +84,15 @@
         "APP": 4.3426
       },
       "last_seen": "2026-12-17T19:23:39.837183+00:00"
+    },
+    "1822115": {
+      "name": "Le Tung Binh",
+      "total_hours": 0.3267,
+      "sessions_count": 1,
+      "by_facility": {
+        "GND": 0.3267
+      },
+      "last_seen": "2026-12-18T15:04:57.930469+00:00"
     }
   },
   "sessions": {
@@ -138,6 +167,22 @@
       "logon_time": "2026-12-17T15:03:06.3784821Z",
       "last_seen": "2026-12-17T19:23:39.837183+00:00",
       "logged_hours": 4.3426
+    },
+    "1502513_2026-12-18T14:40:43.5637127Z": {
+      "cid": "1502513",
+      "callsign": "VVTS_APP",
+      "facility": "APP",
+      "logon_time": "2026-12-18T14:40:43.5637127Z",
+      "last_seen": "2026-12-18T15:04:57.930469+00:00",
+      "logged_hours": 0.404
+    },
+    "1822115_2026-12-18T14:45:21.8995464Z": {
+      "cid": "1822115",
+      "callsign": "VVTS_GND",
+      "facility": "GND",
+      "logon_time": "2026-12-18T14:45:21.8995464Z",
+      "last_seen": "2026-12-18T15:04:57.930469+00:00",
+      "logged_hours": 0.3267
     }
   }
 }
