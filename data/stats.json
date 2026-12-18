@@ -1,25 +1,6 @@
 {
-  "last_updated": "2026-12-18T15:04:57.930469+00:00",
-  "online_now": [
-    {
-      "cid": "1502513",
-      "name": "Duc ",
-      "callsign": "VVTS_APP",
-      "frequency": "125.500",
-      "facility": "APP",
-      "logon_time": "2026-12-18T14:40:43.5637127Z",
-      "duration_hours": 0.4
-    },
-    {
-      "cid": "1822115",
-      "name": "Le Tung Binh",
-      "callsign": "VVTS_GND",
-      "frequency": "121.900",
-      "facility": "GND",
-      "logon_time": "2026-12-18T14:45:21.8995464Z",
-      "duration_hours": 0.33
-    }
-  ],
+  "last_updated": "2026-12-18T19:44:00.153425+00:00",
+  "online_now": [],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
