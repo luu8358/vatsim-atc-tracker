@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-19T08:07:52.285315+00:00",
+  "last_updated": "2026-12-19T14:10:27.114143+00:00",
   "online_now": [
     {
-      "cid": "1822115",
-      "name": "Le Tung Binh",
-      "callsign": "VVNB_GND",
-      "frequency": "121.900",
-      "facility": "GND",
-      "logon_time": "2026-12-19T05:58:13.3274414Z",
-      "duration_hours": 2.16
-    },
-    {
-      "cid": "1718046",
-      "name": "Ly Thuc Duy",
+      "cid": "1556477",
+      "name": "Hajin",
       "callsign": "VVTS_DEL",
       "frequency": "121.800",
       "facility": "DEL",
-      "logon_time": "2026-12-19T08:07:20.8050523Z",
-      "duration_hours": 0.01
+      "logon_time": "2026-12-19T13:39:58.3879919Z",
+      "duration_hours": 0.51
+    },
+    {
+      "cid": "1647005",
+      "name": "D.H",
+      "callsign": "VVTS_APP",
+      "frequency": "125.500",
+      "facility": "APP",
+      "logon_time": "2026-12-19T13:54:42.0925583Z",
+      "duration_hours": 0.26
     }
   ],
   "controllers": {
@@ -77,13 +77,13 @@
       "last_seen": "2026-12-17T14:40:21.396676+00:00"
     },
     "1647005": {
-      "name": "DH",
-      "total_hours": 4.3426,
-      "sessions_count": 1,
+      "name": "D.H",
+      "total_hours": 4.6051,
+      "sessions_count": 2,
       "by_facility": {
-        "APP": 4.3426
+        "APP": 4.6051
       },
-      "last_seen": "2026-12-17T19:23:39.837183+00:00"
+      "last_seen": "2026-12-19T14:10:27.114143+00:00"
     },
     "1822115": {
       "name": "Le Tung Binh",
@@ -93,6 +93,15 @@
         "GND": 2.4875
       },
       "last_seen": "2026-12-19T08:07:52.285315+00:00"
+    },
+    "1556477": {
+      "name": "Hajin",
+      "total_hours": 0.508,
+      "sessions_count": 1,
+      "by_facility": {
+        "DEL": 0.508
+      },
+      "last_seen": "2026-12-19T14:10:27.114143+00:00"
     }
   },
   "sessions": {
@@ -199,6 +208,22 @@
       "logon_time": "2026-12-19T08:07:20.8050523Z",
       "last_seen": "2026-12-19T08:07:52.285315+00:00",
       "logged_hours": 0.0087
+    },
+    "1556477_2026-12-19T13:39:58.3879919Z": {
+      "cid": "1556477",
+      "callsign": "VVTS_DEL",
+      "facility": "DEL",
+      "logon_time": "2026-12-19T13:39:58.3879919Z",
+      "last_seen": "2026-12-19T14:10:27.114143+00:00",
+      "logged_hours": 0.508
+    },
+    "1647005_2026-12-19T13:54:42.0925583Z": {
+      "cid": "1647005",
+      "callsign": "VVTS_APP",
+      "facility": "APP",
+      "logon_time": "2026-12-19T13:54:42.0925583Z",
+      "last_seen": "2026-12-19T14:10:27.114143+00:00",
+      "logged_hours": 0.2625
     }
   }
 }
