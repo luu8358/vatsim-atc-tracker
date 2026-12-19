@@ -1,25 +1,6 @@
 {
-  "last_updated": "2026-12-19T18:28:55.025383+00:00",
-  "online_now": [
-    {
-      "cid": "1647005",
-      "name": "D.H",
-      "callsign": "VVTS_APP",
-      "frequency": "125.500",
-      "facility": "APP",
-      "logon_time": "2026-12-19T16:15:37.1906612Z",
-      "duration_hours": 2.22
-    },
-    {
-      "cid": "2045538",
-      "name": "Tiangkimhong",
-      "callsign": "VVDN_GND",
-      "frequency": "121.600",
-      "facility": "GND",
-      "logon_time": "2026-12-19T17:29:42.2639842Z",
-      "duration_hours": 0.99
-    }
-  ],
+  "last_updated": "2026-12-19T21:38:18.942374+00:00",
+  "online_now": [],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
