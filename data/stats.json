@@ -1,6 +1,16 @@
 {
-  "last_updated": "2026-12-20T00:02:04.744863+00:00",
-  "online_now": [],
+  "last_updated": "2026-12-20T04:50:13.960831+00:00",
+  "online_now": [
+    {
+      "cid": "1822115",
+      "name": "Le Tung Binh",
+      "callsign": "VVTS_GND",
+      "frequency": "121.900",
+      "facility": "GND",
+      "logon_time": "2026-12-20T03:15:14.8715158Z",
+      "duration_hours": 1.58
+    }
+  ],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
@@ -68,12 +78,12 @@
     },
     "1822115": {
       "name": "Le Tung Binh",
-      "total_hours": 2.4875,
-      "sessions_count": 2,
+      "total_hours": 4.0706,
+      "sessions_count": 3,
       "by_facility": {
-        "GND": 2.4875
+        "GND": 4.0706
       },
-      "last_seen": "2026-12-19T08:07:52.285315+00:00"
+      "last_seen": "2026-12-20T04:50:13.960831+00:00"
     },
     "1556477": {
       "name": "Hajin",
@@ -230,6 +240,14 @@
       "logon_time": "2026-12-19T17:29:42.2639842Z",
       "last_seen": "2026-12-19T18:28:55.025383+00:00",
       "logged_hours": 0.9869
+    },
+    "1822115_2026-12-20T03:15:14.8715158Z": {
+      "cid": "1822115",
+      "callsign": "VVTS_GND",
+      "facility": "GND",
+      "logon_time": "2026-12-20T03:15:14.8715158Z",
+      "last_seen": "2026-12-20T04:50:13.960831+00:00",
+      "logged_hours": 1.5831
     }
   }
 }
