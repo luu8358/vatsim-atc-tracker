@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-20T04:50:13.960831+00:00",
+  "last_updated": "2026-12-20T10:31:37.669260+00:00",
   "online_now": [
     {
-      "cid": "1822115",
-      "name": "Le Tung Binh",
-      "callsign": "VVTS_GND",
+      "cid": "1833147",
+      "name": "Tu Gia Long",
+      "callsign": "VVNB_GND",
       "frequency": "121.900",
       "facility": "GND",
-      "logon_time": "2026-12-20T03:15:14.8715158Z",
-      "duration_hours": 1.58
+      "logon_time": "2026-12-20T10:21:42.8007162Z",
+      "duration_hours": 0.17
     }
   ],
   "controllers": {
@@ -41,12 +41,12 @@
     },
     "1833147": {
       "name": "Tu Gia Long",
-      "total_hours": 1.493,
-      "sessions_count": 1,
+      "total_hours": 1.6582,
+      "sessions_count": 2,
       "by_facility": {
-        "GND": 1.493
+        "GND": 1.6582
       },
-      "last_seen": "2026-12-12T11:16:32.315084+00:00"
+      "last_seen": "2026-12-20T10:31:37.669260+00:00"
     },
     "1502513": {
       "name": "Duc ",
@@ -248,6 +248,14 @@
       "logon_time": "2026-12-20T03:15:14.8715158Z",
       "last_seen": "2026-12-20T04:50:13.960831+00:00",
       "logged_hours": 1.5831
+    },
+    "1833147_2026-12-20T10:21:42.8007162Z": {
+      "cid": "1833147",
+      "callsign": "VVNB_GND",
+      "facility": "GND",
+      "logon_time": "2026-12-20T10:21:42.8007162Z",
+      "last_seen": "2026-12-20T10:31:37.669260+00:00",
+      "logged_hours": 0.1652
     }
   }
 }
