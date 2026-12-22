@@ -1,25 +1,6 @@
 {
-  "last_updated": "2026-12-22T14:55:02.767391+00:00",
-  "online_now": [
-    {
-      "cid": "1822115",
-      "name": "Le Tung Binh",
-      "callsign": "VVTS_GND",
-      "frequency": "121.900",
-      "facility": "GND",
-      "logon_time": "2026-12-22T09:04:16.4145679Z",
-      "duration_hours": 5.85
-    },
-    {
-      "cid": "1733695",
-      "name": "Hoang An",
-      "callsign": "VVHM_CTR",
-      "frequency": "132.350",
-      "facility": "CTR",
-      "logon_time": "2026-12-22T14:02:04.5037341Z",
-      "duration_hours": 0.88
-    }
-  ],
+  "last_updated": "2026-12-22T20:44:58.315808+00:00",
+  "online_now": [],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
