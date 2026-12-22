@@ -1,16 +1,6 @@
 {
-  "last_updated": "2026-12-21T18:05:27.925709+00:00",
-  "online_now": [
-    {
-      "cid": "2045538",
-      "name": "2045538",
-      "callsign": "VVTS_GND",
-      "frequency": "121.900",
-      "facility": "GND",
-      "logon_time": "2026-12-21T16:54:38.5641919Z",
-      "duration_hours": 1.18
-    }
-  ],
+  "last_updated": "2026-12-22T00:28:40.976503+00:00",
+  "online_now": [],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
