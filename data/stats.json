@@ -1,15 +1,34 @@
 {
-  "last_updated": "2026-12-22T06:59:19.360136+00:00",
-  "online_now": [],
+  "last_updated": "2026-12-22T14:55:02.767391+00:00",
+  "online_now": [
+    {
+      "cid": "1822115",
+      "name": "Le Tung Binh",
+      "callsign": "VVTS_GND",
+      "frequency": "121.900",
+      "facility": "GND",
+      "logon_time": "2026-12-22T09:04:16.4145679Z",
+      "duration_hours": 5.85
+    },
+    {
+      "cid": "1733695",
+      "name": "Hoang An",
+      "callsign": "VVHM_CTR",
+      "frequency": "132.350",
+      "facility": "CTR",
+      "logon_time": "2026-12-22T14:02:04.5037341Z",
+      "duration_hours": 0.88
+    }
+  ],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
-      "total_hours": 1.3668,
-      "sessions_count": 2,
+      "total_hours": 2.2497,
+      "sessions_count": 3,
       "by_facility": {
-        "CTR": 1.3668
+        "CTR": 2.2497
       },
-      "last_seen": "2026-12-12T11:16:32.315084+00:00"
+      "last_seen": "2026-12-22T14:55:02.767391+00:00"
     },
     "1708358": {
       "name": "1708358",
@@ -68,12 +87,12 @@
     },
     "1822115": {
       "name": "Le Tung Binh",
-      "total_hours": 4.0706,
-      "sessions_count": 3,
+      "total_hours": 9.9168,
+      "sessions_count": 4,
       "by_facility": {
-        "GND": 4.0706
+        "GND": 9.9168
       },
-      "last_seen": "2026-12-20T04:50:13.960831+00:00"
+      "last_seen": "2026-12-22T14:55:02.767391+00:00"
     },
     "1556477": {
       "name": "Hajin",
@@ -296,6 +315,22 @@
       "logon_time": "2026-12-21T16:54:38.5641919Z",
       "last_seen": "2026-12-21T18:05:27.925709+00:00",
       "logged_hours": 1.1804
+    },
+    "1822115_2026-12-22T09:04:16.4145679Z": {
+      "cid": "1822115",
+      "callsign": "VVTS_GND",
+      "facility": "GND",
+      "logon_time": "2026-12-22T09:04:16.4145679Z",
+      "last_seen": "2026-12-22T14:55:02.767391+00:00",
+      "logged_hours": 5.8462
+    },
+    "1733695_2026-12-22T14:02:04.5037341Z": {
+      "cid": "1733695",
+      "callsign": "VVHM_CTR",
+      "facility": "CTR",
+      "logon_time": "2026-12-22T14:02:04.5037341Z",
+      "last_seen": "2026-12-22T14:55:02.767391+00:00",
+      "logged_hours": 0.8829
     }
   }
 }
