@@ -1,6 +1,16 @@
 {
-  "last_updated": "2026-12-24T00:21:41.596336+00:00",
-  "online_now": [],
+  "last_updated": "2026-12-24T06:32:59.246111+00:00",
+  "online_now": [
+    {
+      "cid": "1730178",
+      "name": "Duc Nguyen",
+      "callsign": "VVTS_GND",
+      "frequency": "121.900",
+      "facility": "GND",
+      "logon_time": "2026-12-24T05:20:34.135481Z",
+      "duration_hours": 1.21
+    }
+  ],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
@@ -110,6 +120,15 @@
         "TWR": 0.0312
       },
       "last_seen": "2026-12-20T15:48:58.944248+00:00"
+    },
+    "1730178": {
+      "name": "Duc Nguyen",
+      "total_hours": 1.207,
+      "sessions_count": 1,
+      "by_facility": {
+        "GND": 1.207
+      },
+      "last_seen": "2026-12-24T06:32:59.246111+00:00"
     }
   },
   "sessions": {
@@ -312,6 +331,14 @@
       "logon_time": "2026-12-22T14:02:04.5037341Z",
       "last_seen": "2026-12-22T14:55:02.767391+00:00",
       "logged_hours": 0.8829
+    },
+    "1730178_2026-12-24T05:20:34.135481Z": {
+      "cid": "1730178",
+      "callsign": "VVTS_GND",
+      "facility": "GND",
+      "logon_time": "2026-12-24T05:20:34.135481Z",
+      "last_seen": "2026-12-24T06:32:59.246111+00:00",
+      "logged_hours": 1.207
     }
   }
 }
