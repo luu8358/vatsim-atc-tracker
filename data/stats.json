@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-24T14:19:57.658253+00:00",
+  "last_updated": "2026-12-24T20:05:28.182053+00:00",
   "online_now": [
     {
-      "cid": "1822115",
-      "name": "Le Tung Binh",
-      "callsign": "VVTS_GND",
-      "frequency": "121.900",
-      "facility": "GND",
-      "logon_time": "2026-12-24T12:41:41.0004642Z",
-      "duration_hours": 1.64
+      "cid": "1777108",
+      "name": "Doan Dinh Hoang",
+      "callsign": "VVTS_TWR",
+      "frequency": "118.700",
+      "facility": "TWR",
+      "logon_time": "2026-12-24T19:54:57.3791761Z",
+      "duration_hours": 0.18
     }
   ],
   "controllers": {
@@ -129,6 +129,15 @@
         "GND": 1.207
       },
       "last_seen": "2026-12-24T06:32:59.246111+00:00"
+    },
+    "1777108": {
+      "name": "Doan Dinh Hoang",
+      "total_hours": 0.1752,
+      "sessions_count": 1,
+      "by_facility": {
+        "TWR": 0.1752
+      },
+      "last_seen": "2026-12-24T20:05:28.182053+00:00"
     }
   },
   "sessions": {
@@ -347,6 +356,14 @@
       "logon_time": "2026-12-24T12:41:41.0004642Z",
       "last_seen": "2026-12-24T14:19:57.658253+00:00",
       "logged_hours": 1.638
+    },
+    "1777108_2026-12-24T19:54:57.3791761Z": {
+      "cid": "1777108",
+      "callsign": "VVTS_TWR",
+      "facility": "TWR",
+      "logon_time": "2026-12-24T19:54:57.3791761Z",
+      "last_seen": "2026-12-24T20:05:28.182053+00:00",
+      "logged_hours": 0.1752
     }
   }
 }
