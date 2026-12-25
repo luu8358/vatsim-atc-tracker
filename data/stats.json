@@ -1,16 +1,6 @@
 {
-  "last_updated": "2026-12-24T20:05:28.182053+00:00",
-  "online_now": [
-    {
-      "cid": "1777108",
-      "name": "Doan Dinh Hoang",
-      "callsign": "VVTS_TWR",
-      "frequency": "118.700",
-      "facility": "TWR",
-      "logon_time": "2026-12-24T19:54:57.3791761Z",
-      "duration_hours": 0.18
-    }
-  ],
+  "last_updated": "2026-12-25T00:11:21.098855+00:00",
+  "online_now": [],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
