@@ -1,6 +1,34 @@
 {
-  "last_updated": "2026-12-26T16:37:13.955734+00:00",
-  "online_now": [],
+  "last_updated": "2026-12-26T20:28:59.745111+00:00",
+  "online_now": [
+    {
+      "cid": "2045538",
+      "name": "2045538",
+      "callsign": "VVTS_GND",
+      "frequency": "121.900",
+      "facility": "GND",
+      "logon_time": "2026-12-26T19:10:10.0370531Z",
+      "duration_hours": 1.31
+    },
+    {
+      "cid": "1502513",
+      "name": "1502513",
+      "callsign": "VVHM_CTR",
+      "frequency": "132.350",
+      "facility": "CTR",
+      "logon_time": "2026-12-26T20:01:02.8669826Z",
+      "duration_hours": 0.47
+    },
+    {
+      "cid": "1647005",
+      "name": "1647005",
+      "callsign": "VVTS_APP",
+      "frequency": "125.500",
+      "facility": "APP",
+      "logon_time": "2026-12-26T20:06:05.9193246Z",
+      "duration_hours": 0.38
+    }
+  ],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
@@ -39,14 +67,14 @@
       "last_seen": "2026-12-20T10:31:37.669260+00:00"
     },
     "1502513": {
-      "name": "Duc ",
-      "total_hours": 1.1176,
-      "sessions_count": 2,
+      "name": "1502513",
+      "total_hours": 1.5834,
+      "sessions_count": 3,
       "by_facility": {
-        "CTR": 0.7136,
+        "CTR": 1.1794,
         "APP": 0.404
       },
-      "last_seen": "2026-12-18T15:04:57.930469+00:00"
+      "last_seen": "2026-12-26T20:28:59.745111+00:00"
     },
     "1792412": {
       "name": "Vongchhayyuth",
@@ -58,13 +86,13 @@
       "last_seen": "2026-12-20T15:48:58.944248+00:00"
     },
     "1647005": {
-      "name": "D.H",
-      "total_hours": 6.8267,
-      "sessions_count": 3,
+      "name": "1647005",
+      "total_hours": 7.2083,
+      "sessions_count": 4,
       "by_facility": {
-        "APP": 6.8267
+        "APP": 7.2083
       },
-      "last_seen": "2026-12-19T18:28:55.025383+00:00"
+      "last_seen": "2026-12-26T20:28:59.745111+00:00"
     },
     "1822115": {
       "name": "Le Tung Binh",
@@ -86,12 +114,12 @@
     },
     "2045538": {
       "name": "2045538",
-      "total_hours": 2.1673,
-      "sessions_count": 2,
+      "total_hours": 3.4811,
+      "sessions_count": 3,
       "by_facility": {
-        "GND": 2.1673
+        "GND": 3.4811
       },
-      "last_seen": "2026-12-21T18:05:27.925709+00:00"
+      "last_seen": "2026-12-26T20:28:59.745111+00:00"
     },
     "1455628": {
       "name": "1455628",
@@ -370,6 +398,30 @@
       "logon_time": "2026-12-26T10:01:06.0858497Z",
       "last_seen": "2026-12-26T10:29:07.297982+00:00",
       "logged_hours": 0.467
+    },
+    "2045538_2026-12-26T19:10:10.0370531Z": {
+      "cid": "2045538",
+      "callsign": "VVTS_GND",
+      "facility": "GND",
+      "logon_time": "2026-12-26T19:10:10.0370531Z",
+      "last_seen": "2026-12-26T20:28:59.745111+00:00",
+      "logged_hours": 1.3138
+    },
+    "1502513_2026-12-26T20:01:02.8669826Z": {
+      "cid": "1502513",
+      "callsign": "VVHM_CTR",
+      "facility": "CTR",
+      "logon_time": "2026-12-26T20:01:02.8669826Z",
+      "last_seen": "2026-12-26T20:28:59.745111+00:00",
+      "logged_hours": 0.4658
+    },
+    "1647005_2026-12-26T20:06:05.9193246Z": {
+      "cid": "1647005",
+      "callsign": "VVTS_APP",
+      "facility": "APP",
+      "logon_time": "2026-12-26T20:06:05.9193246Z",
+      "last_seen": "2026-12-26T20:28:59.745111+00:00",
+      "logged_hours": 0.3816
     }
   }
 }
