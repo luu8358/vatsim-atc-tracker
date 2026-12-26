@@ -1,34 +1,6 @@
 {
-  "last_updated": "2026-12-26T20:28:59.745111+00:00",
-  "online_now": [
-    {
-      "cid": "2045538",
-      "name": "2045538",
-      "callsign": "VVTS_GND",
-      "frequency": "121.900",
-      "facility": "GND",
-      "logon_time": "2026-12-26T19:10:10.0370531Z",
-      "duration_hours": 1.31
-    },
-    {
-      "cid": "1502513",
-      "name": "1502513",
-      "callsign": "VVHM_CTR",
-      "frequency": "132.350",
-      "facility": "CTR",
-      "logon_time": "2026-12-26T20:01:02.8669826Z",
-      "duration_hours": 0.47
-    },
-    {
-      "cid": "1647005",
-      "name": "1647005",
-      "callsign": "VVTS_APP",
-      "frequency": "125.500",
-      "facility": "APP",
-      "logon_time": "2026-12-26T20:06:05.9193246Z",
-      "duration_hours": 0.38
-    }
-  ],
+  "last_updated": "2026-12-26T23:58:01.886195+00:00",
+  "online_now": [],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
