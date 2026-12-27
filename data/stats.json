@@ -1,16 +1,6 @@
 {
-  "last_updated": "2026-12-27T17:59:22.678957+00:00",
-  "online_now": [
-    {
-      "cid": "1833147",
-      "name": "Tu Gia Long",
-      "callsign": "VVTS_GND",
-      "frequency": "121.900",
-      "facility": "GND",
-      "logon_time": "2026-12-27T15:01:35.7398901Z",
-      "duration_hours": 2.96
-    }
-  ],
+  "last_updated": "2026-12-27T22:06:36.645491+00:00",
+  "online_now": [],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
