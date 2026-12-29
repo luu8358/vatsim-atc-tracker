@@ -1,6 +1,16 @@
 {
-  "last_updated": "2026-12-28T20:27:26.975491+00:00",
-  "online_now": [],
+  "last_updated": "2026-12-29T03:10:47.415274+00:00",
+  "online_now": [
+    {
+      "cid": "1718046",
+      "name": "Ly Thuc Duy",
+      "callsign": "VVTS_DEL",
+      "frequency": "121.800",
+      "facility": "DEL",
+      "logon_time": "2026-12-29T02:22:38.0108248Z",
+      "duration_hours": 0.8
+    }
+  ],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
@@ -22,12 +32,12 @@
     },
     "1718046": {
       "name": "Ly Thuc Duy",
-      "total_hours": 3.2898,
-      "sessions_count": 2,
+      "total_hours": 4.0924,
+      "sessions_count": 3,
       "by_facility": {
-        "DEL": 3.2898
+        "DEL": 4.0924
       },
-      "last_seen": "2026-12-19T08:07:52.285315+00:00"
+      "last_seen": "2026-12-29T03:10:47.415274+00:00"
     },
     "1833147": {
       "name": "Tu Gia Long",
@@ -410,6 +420,14 @@
       "logon_time": "2026-12-28T08:40:05.6443262Z",
       "last_seen": "2026-12-28T09:49:18.851693+00:00",
       "logged_hours": 1.1537
+    },
+    "1718046_2026-12-29T02:22:38.0108248Z": {
+      "cid": "1718046",
+      "callsign": "VVTS_DEL",
+      "facility": "DEL",
+      "logon_time": "2026-12-29T02:22:38.0108248Z",
+      "last_seen": "2026-12-29T03:10:47.415274+00:00",
+      "logged_hours": 0.8026
     }
   }
 }
