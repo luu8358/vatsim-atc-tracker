@@ -1,6 +1,16 @@
 {
-  "last_updated": "2026-12-29T11:10:15.485448+00:00",
-  "online_now": [],
+  "last_updated": "2026-12-29T18:53:02.861754+00:00",
+  "online_now": [
+    {
+      "cid": "1833147",
+      "name": "Tu Gia Long",
+      "callsign": "VVTS_GND",
+      "frequency": "121.900",
+      "facility": "GND",
+      "logon_time": "2026-12-29T16:50:42.1755293Z",
+      "duration_hours": 2.04
+    }
+  ],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
@@ -31,12 +41,12 @@
     },
     "1833147": {
       "name": "Tu Gia Long",
-      "total_hours": 5.7749,
-      "sessions_count": 4,
+      "total_hours": 7.814,
+      "sessions_count": 5,
       "by_facility": {
-        "GND": 5.7749
+        "GND": 7.814
       },
-      "last_seen": "2026-12-28T09:49:18.851693+00:00"
+      "last_seen": "2026-12-29T18:53:02.861754+00:00"
     },
     "1502513": {
       "name": "1502513",
@@ -418,6 +428,14 @@
       "logon_time": "2026-12-29T02:22:38.0108248Z",
       "last_seen": "2026-12-29T03:10:47.415274+00:00",
       "logged_hours": 0.8026
+    },
+    "1833147_2026-12-29T16:50:42.1755293Z": {
+      "cid": "1833147",
+      "callsign": "VVTS_GND",
+      "facility": "GND",
+      "logon_time": "2026-12-29T16:50:42.1755293Z",
+      "last_seen": "2026-12-29T18:53:02.861754+00:00",
+      "logged_hours": 2.0391
     }
   }
 }
