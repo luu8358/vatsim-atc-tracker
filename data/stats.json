@@ -1,16 +1,6 @@
 {
-  "last_updated": "2026-12-29T03:10:47.415274+00:00",
-  "online_now": [
-    {
-      "cid": "1718046",
-      "name": "Ly Thuc Duy",
-      "callsign": "VVTS_DEL",
-      "frequency": "121.800",
-      "facility": "DEL",
-      "logon_time": "2026-12-29T02:22:38.0108248Z",
-      "duration_hours": 0.8
-    }
-  ],
+  "last_updated": "2026-12-29T11:10:15.485448+00:00",
+  "online_now": [],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
