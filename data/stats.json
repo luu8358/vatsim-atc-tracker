@@ -1,16 +1,6 @@
 {
-  "last_updated": "2026-12-30T06:29:41.493759+00:00",
-  "online_now": [
-    {
-      "cid": "1822115",
-      "name": "Le Tung Binh",
-      "callsign": "VVTS_GND",
-      "frequency": "121.900",
-      "facility": "GND",
-      "logon_time": "2026-12-30T06:11:28.3464968Z",
-      "duration_hours": 0.3
-    }
-  ],
+  "last_updated": "2026-12-30T14:40:01.400024+00:00",
+  "online_now": [],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
