@@ -1,6 +1,61 @@
 {
-  "last_updated": "2026-12-31T08:35:01.085464+00:00",
-  "online_now": [],
+  "last_updated": "2026-12-31T16:45:53.587505+00:00",
+  "online_now": [
+    {
+      "cid": "1502513",
+      "name": "Duc \"Chris\" ",
+      "callsign": "VVHM_CTR",
+      "frequency": "132.350",
+      "facility": "CTR",
+      "logon_time": "2026-12-31T15:40:10.5517853Z",
+      "duration_hours": 1.1
+    },
+    {
+      "cid": "1730178",
+      "name": "Duc Nguyen",
+      "callsign": "VVTS_GND",
+      "frequency": "121.900",
+      "facility": "GND",
+      "logon_time": "2026-12-31T15:44:39.4852158Z",
+      "duration_hours": 1.02
+    },
+    {
+      "cid": "1647005",
+      "name": "D.H",
+      "callsign": "VVTS_TWR",
+      "frequency": "118.700",
+      "facility": "TWR",
+      "logon_time": "2026-12-31T15:44:40.428813Z",
+      "duration_hours": 1.02
+    },
+    {
+      "cid": "1822115",
+      "name": "Le Tung Binh",
+      "callsign": "VVPQ_GND",
+      "frequency": "121.925",
+      "facility": "GND",
+      "logon_time": "2026-12-31T15:48:05.8561253Z",
+      "duration_hours": 0.96
+    },
+    {
+      "cid": "1718046",
+      "name": "Ly Thuc Duy",
+      "callsign": "VVTS_DEL",
+      "frequency": "121.800",
+      "facility": "DEL",
+      "logon_time": "2026-12-31T15:59:00.4787664Z",
+      "duration_hours": 0.78
+    },
+    {
+      "cid": "1582485",
+      "name": "L.T.K",
+      "callsign": "VVDN_TWR",
+      "frequency": "118.350",
+      "facility": "TWR",
+      "logon_time": "2026-12-31T16:27:22.7101093Z",
+      "duration_hours": 0.31
+    }
+  ],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
@@ -22,12 +77,12 @@
     },
     "1718046": {
       "name": "Ly Thuc Duy",
-      "total_hours": 4.58,
-      "sessions_count": 4,
+      "total_hours": 5.3614,
+      "sessions_count": 5,
       "by_facility": {
-        "DEL": 4.58
+        "DEL": 5.3614
       },
-      "last_seen": "2026-12-31T01:33:21.597164+00:00"
+      "last_seen": "2026-12-31T16:45:53.587505+00:00"
     },
     "1833147": {
       "name": "Tu Gia Long",
@@ -39,14 +94,14 @@
       "last_seen": "2026-12-29T18:53:02.861754+00:00"
     },
     "1502513": {
-      "name": "1502513",
-      "total_hours": 1.5834,
-      "sessions_count": 3,
+      "name": "Duc \"Chris\" ",
+      "total_hours": 2.6787,
+      "sessions_count": 4,
       "by_facility": {
-        "CTR": 1.1794,
+        "CTR": 2.2747,
         "APP": 0.404
       },
-      "last_seen": "2026-12-26T20:28:59.745111+00:00"
+      "last_seen": "2026-12-31T16:45:53.587505+00:00"
     },
     "1792412": {
       "name": "Vongchhayyuth",
@@ -58,22 +113,23 @@
       "last_seen": "2026-12-20T15:48:58.944248+00:00"
     },
     "1647005": {
-      "name": "1647005",
-      "total_hours": 7.2083,
-      "sessions_count": 4,
+      "name": "D.H",
+      "total_hours": 8.2286,
+      "sessions_count": 5,
       "by_facility": {
-        "APP": 7.2083
+        "APP": 7.2083,
+        "TWR": 1.0203
       },
-      "last_seen": "2026-12-26T20:28:59.745111+00:00"
+      "last_seen": "2026-12-31T16:45:53.587505+00:00"
     },
     "1822115": {
       "name": "Le Tung Binh",
-      "total_hours": 12.4848,
-      "sessions_count": 8,
+      "total_hours": 13.4481,
+      "sessions_count": 9,
       "by_facility": {
-        "GND": 12.4848
+        "GND": 13.4481
       },
-      "last_seen": "2026-12-30T06:29:41.493759+00:00"
+      "last_seen": "2026-12-31T16:45:53.587505+00:00"
     },
     "1556477": {
       "name": "Hajin",
@@ -113,12 +169,12 @@
     },
     "1730178": {
       "name": "Duc Nguyen",
-      "total_hours": 1.207,
-      "sessions_count": 1,
+      "total_hours": 2.2276,
+      "sessions_count": 2,
       "by_facility": {
-        "GND": 1.207
+        "GND": 2.2276
       },
-      "last_seen": "2026-12-24T06:32:59.246111+00:00"
+      "last_seen": "2026-12-31T16:45:53.587505+00:00"
     },
     "1777108": {
       "name": "Doan Dinh Hoang",
@@ -128,6 +184,15 @@
         "TWR": 0.1752
       },
       "last_seen": "2026-12-24T20:05:28.182053+00:00"
+    },
+    "1582485": {
+      "name": "L.T.K",
+      "total_hours": 0.3086,
+      "sessions_count": 1,
+      "by_facility": {
+        "TWR": 0.3086
+      },
+      "last_seen": "2026-12-31T16:45:53.587505+00:00"
     }
   },
   "sessions": {
@@ -442,6 +507,54 @@
       "logon_time": "2026-12-31T01:04:06.088851Z",
       "last_seen": "2026-12-31T01:33:21.597164+00:00",
       "logged_hours": 0.4876
+    },
+    "1502513_2026-12-31T15:40:10.5517853Z": {
+      "cid": "1502513",
+      "callsign": "VVHM_CTR",
+      "facility": "CTR",
+      "logon_time": "2026-12-31T15:40:10.5517853Z",
+      "last_seen": "2026-12-31T16:45:53.587505+00:00",
+      "logged_hours": 1.0953
+    },
+    "1730178_2026-12-31T15:44:39.4852158Z": {
+      "cid": "1730178",
+      "callsign": "VVTS_GND",
+      "facility": "GND",
+      "logon_time": "2026-12-31T15:44:39.4852158Z",
+      "last_seen": "2026-12-31T16:45:53.587505+00:00",
+      "logged_hours": 1.0206
+    },
+    "1647005_2026-12-31T15:44:40.428813Z": {
+      "cid": "1647005",
+      "callsign": "VVTS_TWR",
+      "facility": "TWR",
+      "logon_time": "2026-12-31T15:44:40.428813Z",
+      "last_seen": "2026-12-31T16:45:53.587505+00:00",
+      "logged_hours": 1.0203
+    },
+    "1822115_2026-12-31T15:48:05.8561253Z": {
+      "cid": "1822115",
+      "callsign": "VVPQ_GND",
+      "facility": "GND",
+      "logon_time": "2026-12-31T15:48:05.8561253Z",
+      "last_seen": "2026-12-31T16:45:53.587505+00:00",
+      "logged_hours": 0.9633
+    },
+    "1718046_2026-12-31T15:59:00.4787664Z": {
+      "cid": "1718046",
+      "callsign": "VVTS_DEL",
+      "facility": "DEL",
+      "logon_time": "2026-12-31T15:59:00.4787664Z",
+      "last_seen": "2026-12-31T16:45:53.587505+00:00",
+      "logged_hours": 0.7814
+    },
+    "1582485_2026-12-31T16:27:22.7101093Z": {
+      "cid": "1582485",
+      "callsign": "VVDN_TWR",
+      "facility": "TWR",
+      "logon_time": "2026-12-31T16:27:22.7101093Z",
+      "last_seen": "2026-12-31T16:45:53.587505+00:00",
+      "logged_hours": 0.3086
     }
   }
 }
