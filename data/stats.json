@@ -1,15 +1,88 @@
 {
-  "last_updated": "2027-01-02T06:51:27.199522+00:00",
-  "online_now": [],
+  "last_updated": "2027-01-02T14:14:45.649173+00:00",
+  "online_now": [
+    {
+      "cid": "1718046",
+      "name": "Ly Thuc Duy",
+      "callsign": "VVTS_DEL",
+      "frequency": "121.800",
+      "facility": "DEL",
+      "logon_time": "2027-01-02T11:51:18.2586114Z",
+      "duration_hours": 2.39
+    },
+    {
+      "cid": "1647005",
+      "name": "D.H",
+      "callsign": "VVTS_APP",
+      "frequency": "125.500",
+      "facility": "APP",
+      "logon_time": "2027-01-02T11:51:51.2623632Z",
+      "duration_hours": 2.38
+    },
+    {
+      "cid": "1822115",
+      "name": "Le Tung Binh",
+      "callsign": "VVTS_GND",
+      "frequency": "121.900",
+      "facility": "GND",
+      "logon_time": "2027-01-02T11:52:08.1054997Z",
+      "duration_hours": 2.38
+    },
+    {
+      "cid": "1651770",
+      "name": "Bui Duc Hai Anh",
+      "callsign": "VVTS_F_APP",
+      "frequency": "126.350",
+      "facility": "APP",
+      "logon_time": "2027-01-02T12:01:09.3918157Z",
+      "duration_hours": 2.23
+    },
+    {
+      "cid": "1777108",
+      "name": "Doan Dinh Hoang",
+      "callsign": "VVTS_TWR",
+      "frequency": "118.700",
+      "facility": "TWR",
+      "logon_time": "2027-01-02T12:02:21.8327504Z",
+      "duration_hours": 2.21
+    },
+    {
+      "cid": "1733695",
+      "name": "Hoang An",
+      "callsign": "VVHM__CTR",
+      "frequency": "132.350",
+      "facility": "CTR",
+      "logon_time": "2027-01-02T12:53:08.6722139Z",
+      "duration_hours": 1.36
+    },
+    {
+      "cid": "1502513",
+      "name": "Duc Nguyen",
+      "callsign": "VVHM_3_CTR",
+      "frequency": "120.900",
+      "facility": "CTR",
+      "logon_time": "2027-01-02T12:56:56.0565196Z",
+      "duration_hours": 1.3
+    },
+    {
+      "cid": "1833147",
+      "name": "Tu Gia Long",
+      "callsign": "VVTS_2_GND",
+      "frequency": "121.600",
+      "facility": "GND",
+      "logon_time": "2027-01-02T14:02:02.0254249Z",
+      "duration_hours": 0.21
+    }
+  ],
   "controllers": {
     "1733695": {
       "name": "Hoang An",
-      "total_hours": 2.2497,
-      "sessions_count": 3,
+      "total_hours": 3.61,
+      "sessions_count": 4,
       "by_facility": {
-        "CTR": 2.2497
+        "CTR": 3.61
       },
-      "last_seen": "2026-12-22T14:55:02.767391+00:00"
+      "last_seen": "2027-01-02T14:14:45.649173+00:00"
     },
     "1708358": {
       "name": "1708358",
@@ -22,31 +95,31 @@
     },
     "1718046": {
       "name": "Ly Thuc Duy",
-      "total_hours": 5.3614,
-      "sessions_count": 5,
+      "total_hours": 7.7523,
+      "sessions_count": 6,
       "by_facility": {
-        "DEL": 5.3614
+        "DEL": 7.7523
       },
-      "last_seen": "2026-12-31T16:45:53.587505+00:00"
+      "last_seen": "2027-01-02T14:14:45.649173+00:00"
     },
     "1833147": {
       "name": "Tu Gia Long",
-      "total_hours": 7.814,
-      "sessions_count": 5,
+      "total_hours": 8.0261,
+      "sessions_count": 6,
       "by_facility": {
-        "GND": 7.814
+        "GND": 8.0261
       },
-      "last_seen": "2026-12-29T18:53:02.861754+00:00"
+      "last_seen": "2027-01-02T14:14:45.649173+00:00"
     },
     "1502513": {
-      "name": "Duc \"Chris\" ",
-      "total_hours": 2.6787,
-      "sessions_count": 4,
+      "name": "Duc Nguyen",
+      "total_hours": 3.9758,
+      "sessions_count": 5,
       "by_facility": {
-        "CTR": 2.2747,
+        "CTR": 3.5718,
         "APP": 0.404
       },
-      "last_seen": "2026-12-31T16:45:53.587505+00:00"
+      "last_seen": "2027-01-02T14:14:45.649173+00:00"
     },
     "1792412": {
       "name": "Vongchhayyuth",
@@ -59,22 +132,22 @@
     },
     "1647005": {
       "name": "D.H",
-      "total_hours": 8.2286,
-      "sessions_count": 5,
+      "total_hours": 10.6104,
+      "sessions_count": 6,
       "by_facility": {
-        "APP": 7.2083,
+        "APP": 9.5901,
         "TWR": 1.0203
       },
-      "last_seen": "2026-12-31T16:45:53.587505+00:00"
+      "last_seen": "2027-01-02T14:14:45.649173+00:00"
     },
     "1822115": {
       "name": "Le Tung Binh",
-      "total_hours": 13.4481,
-      "sessions_count": 9,
+      "total_hours": 15.8252,
+      "sessions_count": 10,
       "by_facility": {
-        "GND": 13.4481
+        "GND": 15.8252
       },
-      "last_seen": "2026-12-31T16:45:53.587505+00:00"
+      "last_seen": "2027-01-02T14:14:45.649173+00:00"
     },
     "1556477": {
       "name": "Hajin",
@@ -123,12 +196,12 @@
     },
     "1777108": {
       "name": "Doan Dinh Hoang",
-      "total_hours": 0.1752,
-      "sessions_count": 1,
+      "total_hours": 2.3818,
+      "sessions_count": 2,
       "by_facility": {
-        "TWR": 0.1752
+        "TWR": 2.3818
       },
-      "last_seen": "2026-12-24T20:05:28.182053+00:00"
+      "last_seen": "2027-01-02T14:14:45.649173+00:00"
     },
     "1582485": {
       "name": "L.T.K",
@@ -138,6 +211,15 @@
         "TWR": 0.3086
       },
       "last_seen": "2026-12-31T16:45:53.587505+00:00"
+    },
+    "1651770": {
+      "name": "Bui Duc Hai Anh",
+      "total_hours": 2.2267,
+      "sessions_count": 1,
+      "by_facility": {
+        "APP": 2.2267
+      },
+      "last_seen": "2027-01-02T14:14:45.649173+00:00"
     }
   },
   "sessions": {
@@ -500,6 +582,70 @@
       "logon_time": "2026-12-31T16:27:22.7101093Z",
       "last_seen": "2026-12-31T16:45:53.587505+00:00",
       "logged_hours": 0.3086
+    },
+    "1718046_2027-01-02T11:51:18.2586114Z": {
+      "cid": "1718046",
+      "callsign": "VVTS_DEL",
+      "facility": "DEL",
+      "logon_time": "2027-01-02T11:51:18.2586114Z",
+      "last_seen": "2027-01-02T14:14:45.649173+00:00",
+      "logged_hours": 2.3909
+    },
+    "1647005_2027-01-02T11:51:51.2623632Z": {
+      "cid": "1647005",
+      "callsign": "VVTS_APP",
+      "facility": "APP",
+      "logon_time": "2027-01-02T11:51:51.2623632Z",
+      "last_seen": "2027-01-02T14:14:45.649173+00:00",
+      "logged_hours": 2.3818
+    },
+    "1822115_2027-01-02T11:52:08.1054997Z": {
+      "cid": "1822115",
+      "callsign": "VVTS_GND",
+      "facility": "GND",
+      "logon_time": "2027-01-02T11:52:08.1054997Z",
+      "last_seen": "2027-01-02T14:14:45.649173+00:00",
+      "logged_hours": 2.3771
+    },
+    "1651770_2027-01-02T12:01:09.3918157Z": {
+      "cid": "1651770",
+      "callsign": "VVTS_F_APP",
+      "facility": "APP",
+      "logon_time": "2027-01-02T12:01:09.3918157Z",
+      "last_seen": "2027-01-02T14:14:45.649173+00:00",
+      "logged_hours": 2.2267
+    },
+    "1777108_2027-01-02T12:02:21.8327504Z": {
+      "cid": "1777108",
+      "callsign": "VVTS_TWR",
+      "facility": "TWR",
+      "logon_time": "2027-01-02T12:02:21.8327504Z",
+      "last_seen": "2027-01-02T14:14:45.649173+00:00",
+      "logged_hours": 2.2066
+    },
+    "1733695_2027-01-02T12:53:08.6722139Z": {
+      "cid": "1733695",
+      "callsign": "VVHM__CTR",
+      "facility": "CTR",
+      "logon_time": "2027-01-02T12:53:08.6722139Z",
+      "last_seen": "2027-01-02T14:14:45.649173+00:00",
+      "logged_hours": 1.3603
+    },
+    "1502513_2027-01-02T12:56:56.0565196Z": {
+      "cid": "1502513",
+      "callsign": "VVHM_3_CTR",
+      "facility": "CTR",
+      "logon_time": "2027-01-02T12:56:56.0565196Z",
+      "last_seen": "2027-01-02T14:14:45.649173+00:00",
+      "logged_hours": 1.2971
+    },
+    "1833147_2027-01-02T14:02:02.0254249Z": {
+      "cid": "1833147",
+      "callsign": "VVTS_2_GND",
+      "facility": "GND",
+      "logon_time": "2027-01-02T14:02:02.0254249Z",
+      "last_seen": "2027-01-02T14:14:45.649173+00:00",
+      "logged_hours": 0.2121
     }
   }
 }
